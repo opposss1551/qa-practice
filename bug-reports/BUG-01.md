@@ -1,7 +1,7 @@
 # BUG-01: ใส่ข้อความที่มีช่องว่างเกิน 1 ช่อง แล้วแสดงผลไม่ตรง
 
 **Severity:** low 
-**Environment:**  ขนาดจอ 
+**Environment:**  ขนาดจอ 1920x1080, chrome Version 158.0.8127.108 , win 11
 **วันที่เจอ:** 2026 12 09
 
 ## ขั้นตอนทำซ้ำ (Steps to reproduce)
