@@ -1,11 +1,11 @@
 # BUG-01: ใส่ข้อความที่มีช่องว่างเกิน 1 ช่อง แล้วแสดงผลไม่ตรง
 
 **Severity:** low 
-**Environment:**  ขนาดจอ 1920x1080, chrome Version 158.0.8127.108 , win 11
+**Environment:**  https://demo.playwright.dev/todomvc/#/, ขนาดจอ 1920x1080, chrome 158.0.8127.108 , win 11
 **วันที่เจอ:** 2026 12 09
 
 ## ขั้นตอนทำซ้ำ (Steps to reproduce)
-1.เข้าเว็บ https://demo.playwright.dev/todomvc/#/
+1.เข้าเว็บ 
 2.ใส่ข้อความที่ต้องการทดสอบ ใน todo list
 3.ใช้ spacebar มากกว่า 1 ครั้ง เพื่อแยกคำ
 4.กด enter
