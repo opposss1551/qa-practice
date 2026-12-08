@@ -2,18 +2,18 @@
 
 **Severity:**  Low
 **Environment:** saucedemo.com, chrome 158.0.8127.108 , win 11
-**วันที่เจอ:** YYYY-MM-DD
+**วันที่เจอ:** 2026 12 09
 
 ## ขั้นตอนทำซ้ำ (Steps to reproduce)
-1.เข้าเว็บ 158.0.8127.108
+1.เข้าเว็บ https://www.saucedemo.com
 2.log in ด้วย user: problem_user และ pass: secret_sauce
-3.อ่านข้อความ
+3.ดูที่รูปสินค้าทุกชิ้น
 
 ## ผลที่คาดหวัง (Expected)
-ข้อความอ่านได้โดยไม่มีข้อผิดพลาด
+รูปสินค้าตรงกับสินค้า
 
 ## ผลที่เกิดจริง (Actual)
-มีส่วนของโค้ดหลุดออกมา carry.allTheThings() และ Test.allTheThings() T-Shirt (Red)
+รูปสินค้าไม่ใช่รูปสินค้า
 
 ## หลักฐาน
 ![screenshot](images/BUG-02.png)
